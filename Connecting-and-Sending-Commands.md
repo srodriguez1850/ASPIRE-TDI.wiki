@@ -13,3 +13,8 @@ After a successful connection, the TDI will accept commands in the format of:
 ```
 cmd:<command>/nargs:<number of arguments>/arg1:<first argument>/arg2:<second argument>/.../argn:<nth argument>
 ```
+* cmd: the string identifier for the Action to be executed.
+* nargs: number of arguments
+* argn: argument (number: integer or double, or a string)
+
+The number and types of arguments will depend on the Action that is desired to be executed.
