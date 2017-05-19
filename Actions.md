@@ -7,7 +7,7 @@ An Action is an overarching command that a drone executes. It is comprised by a 
 >   * Subtask 2 (# parameters)
 >   * Subtask n (# parameters)
 
-See the [Subtask](about:blank) page for information about Subtask parameters.
+See the [Subtasks](https://github.com/srodriguez1850/ASPIRE-TDI/wiki/Subtasks) page for information about Subtask parameters.
 
 ## Subtask List
 
