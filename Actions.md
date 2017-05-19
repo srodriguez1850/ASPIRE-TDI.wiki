@@ -1,4 +1,4 @@
-# What is an Action?
+## What is an Action?
 
 An Action is an overarching command that a drone executes. It is comprised by a combination of Subtasks. The following is a list of all implemented Actions, with the following format.
 
@@ -9,7 +9,7 @@ An Action is an overarching command that a drone executes. It is comprised by a 
 
 See the [Subtask](about:blank) page for information about Subtask parameters.
 
-# Subtask List
+## Subtask List
 
 * Return Home (return_home) - 0 parameters: Move the drone to the location specified within the Task Delegation Interface's Options.  The value of HOME_COORD (Home Coordinates) can be changed in tdi_constants.py.
 * Move To Position Debug (move_to_position_debug) - 3 parameters: Move to a specified XYZ coordinate in the active drone space.
