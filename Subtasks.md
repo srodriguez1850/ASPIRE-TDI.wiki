@@ -1,6 +1,6 @@
 ## What is a Subtask?
 
-A Subtask is a block of movement that the drone executes. The combination of Subtasks form an Action. Subtasks receive the argument list and pop the necessary arguments needed for each subtask.
+A Subtask is a block of movement that the drone executes. The combination of Subtasks form an Action. Subtasks receive the argument list and pop the necessary arguments needed for each Subtask.
 
 ## Subtask List
 
