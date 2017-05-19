@@ -1,4 +1,4 @@
-# Connecting to the Task Delegation Interface
+## Connecting to the Task Delegation Interface
 
 Connecting to the TDI is simple, and can be done by following these steps:
 1. Open a socket, connect to the IP address of the machine running ROS (e.g. 192.168.1.x) on port 4000.
@@ -7,7 +7,7 @@ Connecting to the TDI is simple, and can be done by following these steps:
 4. Send your commands; the TDI is ready to receive.
 The 3-way handshake is done in addition to establishing the socket connection, as the TDI ensures that the connecting application is a valid client.
 
-# Sending Commands
+## Sending Commands
 
 After a successful connection, the TDI will accept commands in the format of:
 ```
